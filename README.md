@@ -1,19 +1,14 @@
 # Fida Games
 
-Fidaullah Khan ke games ka code aur record yahan mehfooz rahega.
+Private backup of Fida's games.
 
-## Games
+## Coin Dash: Sunset Sprint
+- `coin-dash/www/index.html` — current game source (1.0.4 test build, 16 Dec 2026)
+- `coin-dash/android/` — Capacitor Android project sources (Java, manifest, Gradle)
+- Package: `com.fida.coindash.sunsetsprint`
+- Signing keystore and its passwords are deliberately NOT in this repo. They stay offline/private.
 
-### Coin Dash: Sunset Sprint
-- Android endless runner, package `com.fida.coindash.sunsetsprint`
-- Version 1.0.4 test build tayyar hai, phone par chalti hai
-- Agla qadam: Play Store ki tayyari (Play Console account, 12 testers, 14 din ka test)
+## Gullu Ballu Runner
+- `gullu-ballu-runner/index.html` — current improved build (Race Mode, Combo/Fever, zones, upgrades), 16 Dec 2026
 
-### Gullu Ballu Runner
-- Browser mein chalne wali lane-runner game, Gullu vs Ballu
-- Race Mode, Combo/Fever, missions, upgrades aur saved record
-- Agla qadam: aur polish, phir install wali file
-
-## Usool
-- Har game original hogi, kisi ki copy nahi
-- Har tabdeeli yahan record hogi taake purana version hamesha wapas mil sakay
+APK/AAB binaries are not stored here; they are rebuilt from source.

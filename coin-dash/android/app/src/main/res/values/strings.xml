@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Coin Dash: Sunset Sprint</string>
+    <string name="title_activity_main">Coin Dash: Sunset Sprint</string>
+    <string name="package_name">com.fida.coindash.sunsetsprint</string>
+    <string name="custom_url_scheme">com.fida.coindash.sunsetsprint</string>
+</resources>
